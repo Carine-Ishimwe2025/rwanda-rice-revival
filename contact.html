@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rwanda Rice Revival</title>
+  <meta name="description" content="Rwanda Rice Revival is a farmer-centered venture focused on rice sector transformation in Rwanda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Rwanda Rice Revival logo">
+        <div class="brand-name">Rwanda Rice Revival<small>Reviving Rice. Empowering Rwanda.</small></div>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="nav-links">
+        <a href="index.html" class="">Home</a>
+        <a href="about.html" class="">About</a>
+        <a href="roadmap.html" class="">Roadmap</a>
+        <a href="team.html" class="">Team</a>
+        <a href="contact.html" class="nav-cta active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">Built for impact and growth</span>
+        <h1>Open for partnerships, collaboration, and meaningful conversations.</h1>
+        <p class="lead">We are open for partnerships, collaboration, and meaningful conversations.</p>
+      </div>
+    </section>
+    
+<section class="section">
+  <div class="container contact-grid">
+    <div class="contact-card">
+      <span class="tag">Contact</span>
+      <h2 class="section-title">Let's start a conversation</h2>
+      <p class="lead">We are open to partnerships, agricultural collaboration, technical support, and meaningful conversations that can help this work grow well.</p>
+      <p><strong>Email:</strong> <a href="mailto:carineishimwe750@gmail.com">carineishimwe750@gmail.com</a></p>
+      <p><strong>Location:</strong> Rwamagana, Eastern Province, Rwanda</p>
+      <ul class="list-clean">
+        <li><a href="https://www.linkedin.com/in/carine-ishimwe-329153235" target="_blank" rel="noopener noreferrer">Carine Ishimwe</a></li>
+        <li><a href="https://www.linkedin.com/in/muhire-sharifu" target="_blank" rel="noopener noreferrer">Muhire Sharifu</a></li>
+        <li><a href="https://www.linkedin.com/in/rachelhoziyana" target="_blank" rel="noopener noreferrer">Rachel Hoziyana</a></li>
+      </ul>
+    </div>
+
+    <div class="contact-card">
+      <h3>Quick message form</h3>
+      <p class="note">Use the form below to send your message directly to the team.</p>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none;"><label>Don’t fill this out if you're human: <input name="bot-field"></label></p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your full name">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com">
+          </div>
+          <div class="field full">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="How would you like to work with us?">
+          </div>
+          <div class="field full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here"></textarea>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <a class="btn btn-secondary" href="mailto:carineishimwe750@gmail.com">Email directly</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Rwanda Rice Revival</strong>
+        <p>Reviving Rice. Empowering Rwanda.</p>
+      </div>
+      <p>© <span id="year"></span> Rwanda Rice Revival. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
